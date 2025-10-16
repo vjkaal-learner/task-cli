@@ -1,0 +1,34 @@
+Add, Update, and Delete tasks
+Mark a task as in progress or done
+List all tasks
+List all tasks that are done
+List all tasks that are not done
+List all tasks that are in progress
+
+read/write in JSON File
+no external framework / libaries
+
+task properties:
+    id
+    desc
+    status
+    cratedAt: pending
+    updatedAt: pending
+
+
+-- system design
+
+task: structure containing all the required fields
+list: list of task objects
+indexer: indexing the task object list
+
+
+task life cycle:
+1. creation (put into file)
+2. update to progression (keep a copy of all in-progress tasks in memory)
+3. update to done (put into file)
+
+file handling:
+    file creation (if not exist)
+    file updation (task create / update / delete)
+    put file content into audit (fortnightly)
