@@ -11,4 +11,4 @@ include_directories(${CMAKE_SOURCE_DIR}/inc)
 
 # Add subdirs
 add_subdirectory(src)
-add_subdirectory(tests)
+add_subdirectory(Testing)

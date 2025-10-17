@@ -24,5 +24,5 @@ foreach(test_source ${TEST_SOURCES})
 
 
   # Register with CTest
-  add_test(NAME ${test_name} COMMAND ${CMAKE_CURRENT_SOURCE_DIR}/${test_name} -v)
+  add_test(NAME ${test_name} COMMAND $<TARGET_FILE:${test_name}> -v)
 endforeach()
