@@ -34,9 +34,9 @@ void emptyList();
 
 int newTask(char* description); // 1 added; -1 not added
 void updateTaskDescription(int id, char* description);
-void setTaskStatusPending(int id);
-void setTaskStatusOngoind(int id);
-void setTaskStatusDone(int id);
+int setTaskStatusPending(int id);
+int setTaskStatusOngoing(int id);
+int setTaskStatusDone(int id);
 void deleteTask(int id);
 
 #endif

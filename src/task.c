@@ -50,21 +50,54 @@ void updateTaskDescription(int id, char *description) {
   }
 }
 
-void setTaskStatusPending(int id) {
-  if(tasks != NULL && id < taskId) {
-    tasks[id].status = pending;
+int setTaskStatusPending(int id) {
+  if(tasks != NULL) {
+    if(id < taskId) {
+        tasks[id].status = pending;
+        return 0;
+    }
+    else {
+        fprintf(stderr, "Task not found");
+        return -2;
+    }
+  }
+  else {
+      fprintf(stderr, "There are no tasks");
+      return -1;
   }
 }
 
-void setTaskStatusOngoing(int id) {
-  if(tasks != NULL && id < taskId) {
-    tasks[id].status = ongoing;
+int setTaskStatusOngoing(int id) {
+  if(tasks != NULL) {
+    if(id < taskId) {
+      tasks[id].status = ongoing;
+      return 0;
+    }
+    else {
+        fprintf(stderr, "Task not found");
+        return -2;
+    }
+  }
+  else {
+      fprintf(stderr, "There are no tasks");
+      return -1;
   }
 }
 
-void setTaskStatusDone(int id) {
-  if(tasks != NULL && id < taskId) {
-    tasks[id].status = done;
+int setTaskStatusDone(int id) {
+  if(tasks != NULL) {
+    if(id < taskId) {
+        tasks[id].status = done;
+        return 0;
+    }
+    else {
+        fprintf(stderr, "Task not found");
+        return -2;
+    }
+  }
+  else {
+      fprintf(stderr, "There are no tasks");
+      return -1;
   }
 }
 
