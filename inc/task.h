@@ -38,6 +38,6 @@ int updateTaskDescription(int id, char* description);
 int setTaskStatusPending(int id);
 int setTaskStatusOngoing(int id);
 int setTaskStatusDone(int id);
-void deleteTask(int id);
+int deleteTask(int id);
 
 #endif

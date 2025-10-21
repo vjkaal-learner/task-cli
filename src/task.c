@@ -100,8 +100,17 @@ int setTaskStatusDone(int id) {
   }
 }
 
-void deleteTask(int id) {
-  if(tasks != NULL && id < taskId) {
-    tasks[id].isActive = 0;
+int deleteTask(int id) {
+  if(tasks != NULL) {
+    if(id < taskId) {
+        tasks[id].isActive = 0;
+        return 0;
+    }
+    else {
+        return -2;
+    }
+  }
+  else {
+      return -1;
   }
 }
