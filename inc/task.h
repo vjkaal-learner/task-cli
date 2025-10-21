@@ -33,7 +33,7 @@ void emptyList();
 // task methods
 
 int newTask(char* description); // 1 added; -1 not added
-void updateTaskDescription(int id, char* description);
+int updateTaskDescription(int id, char* description);
 int setTaskStatusPending(int id);
 int setTaskStatusOngoing(int id);
 int setTaskStatusDone(int id);

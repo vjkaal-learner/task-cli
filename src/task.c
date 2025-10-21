@@ -31,22 +31,21 @@ int newTask(char *description) {
 }
 
 
-void updateTaskDescription(int id, char *description) {
+int updateTaskDescription(int id, char *description) {
   if(tasks != NULL) {
     if(id < taskId) {
-      if(strlen(description) > 0) {
-        strncpy(tasks[taskId].desc, description, sizeof(tasks[taskId].desc)-1);
-      }
-      else {
-        tasks[taskId].desc[sizeof(tasks[taskId].desc)-1] = '\0';
-      }
+        strncpy(tasks[id].desc, description, sizeof(tasks[id].desc)-1);
+        tasks[id].desc[sizeof(tasks[id].desc) - 1] = '\0';
+        return 0;
     }
     else {
       fprintf(stderr, "Task not found");
+      return -2;
     }
   }
   else {
     fprintf(stderr, "There are no tasks");
+    return -1;
   }
 }
 
