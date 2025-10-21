@@ -23,7 +23,7 @@ int newTask(char *description) {
   else {
     tasks[taskId].desc[sizeof(tasks[taskId].desc)-1] = '\0';
   }
-  tasks[taskId].status = pending;
+  tasks[taskId].status = fresh;
   tasks[taskId].isActive = 1;
   taskId++;
   

@@ -31,7 +31,7 @@ static void test_newTask_with_description(void **state) {
     assert_non_null(tasks);
     assert_int_equal(tasks[1].id, 1);
     assert_string_equal(tasks[1].desc, "Hello Task");
-    assert_int_equal(tasks[1].status, pending);
+    assert_int_equal(tasks[1].status, fresh);
     assert_int_equal(tasks[1].isActive, 1);
 }
 
@@ -44,7 +44,7 @@ static void test_newTask_empty_description(void **state) {
     assert_non_null(tasks);
     assert_int_equal(tasks[1].id, 1);
     assert_string_equal(tasks[1].desc, "");  // should be empty string
-    assert_int_equal(tasks[1].status, pending);
+    assert_int_equal(tasks[1].status, fresh);
     assert_int_equal(tasks[1].isActive, 1);
 }
 

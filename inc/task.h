@@ -9,6 +9,7 @@ extern int taskId;
 extern int list_size;
 
 enum status {
+    fresh,
     pending,
     ongoing,
     done
