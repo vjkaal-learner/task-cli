@@ -1,5 +1,3 @@
-#include "./inc/task.c"
-
 #include<stdio.h>
 
 
