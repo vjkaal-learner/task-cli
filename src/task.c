@@ -26,7 +26,7 @@ int newTask(char *description) {
   tasks[taskId].status = fresh;
   tasks[taskId].isActive = 1;
   taskId++;
-  
+  printf("%s (ID: %d)\n", "Task added successfully", taskId);
   return 1;
 }
 
@@ -36,6 +36,7 @@ int updateTaskDescription(int id, char *description) {
     if(id < taskId) {
         strncpy(tasks[id].desc, description, sizeof(tasks[id].desc)-1);
         tasks[id].desc[sizeof(tasks[id].desc) - 1] = '\0';
+        printf("%s\n", "Task description updated successfully");
         return 0;
     }
     else {
@@ -53,6 +54,7 @@ int setTaskStatusPending(int id) {
   if(tasks != NULL) {
     if(id < taskId) {
         tasks[id].status = pending;
+        printf("%s\n", "Task status set to pending");
         return 0;
     }
     else {
@@ -70,6 +72,7 @@ int setTaskStatusOngoing(int id) {
   if(tasks != NULL) {
     if(id < taskId) {
       tasks[id].status = ongoing;
+      printf("%s\n", "Task status set to ongoing");
       return 0;
     }
     else {
@@ -87,6 +90,7 @@ int setTaskStatusDone(int id) {
   if(tasks != NULL) {
     if(id < taskId) {
         tasks[id].status = done;
+        printf("%s\n", "Task Completed");
         return 0;
     }
     else {
@@ -104,6 +108,7 @@ int deleteTask(int id) {
   if(tasks != NULL) {
     if(id < taskId) {
         tasks[id].isActive = 0;
+        printf("%s\n", "Task Deleted");
         return 0;
     }
     else {
