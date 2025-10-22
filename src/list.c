@@ -39,11 +39,11 @@ int printList() {
                     printf("%d %s %d %d\n", tasks[i].id, tasks[i].desc, tasks[i].status, tasks[i].isActive);
                 }
             }
-            return 1;
+            return 0;
         }
         else {
             printf("%s\n", "There are no tasks");
-            return 0;
+            return -2;
         }
     }
     else {
